@@ -1,0 +1,29 @@
+name: recy-pose-mps
+channels:
+  - conda-forge
+
+dependencies:
+  # Core
+  - python=3.10
+  - pip>=23
+
+  # Scientific / utility stack
+  - numpy
+  - scipy
+  - opencv
+  - pyyaml
+  - tqdm
+  - matplotlib
+  - ffmpeg
+  - ipykernel
+  - rich
+
+  # Things we install from PyPI
+  - pip:
+      # PyTorch for macOS (MPS support is in these wheels)
+      - torch
+      - torchvision
+      - torchaudio
+
+      # OpenMMLab installer
+      - openmim
