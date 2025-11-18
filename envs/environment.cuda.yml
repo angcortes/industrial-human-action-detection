@@ -1,0 +1,23 @@
+name: recy-pose-cuda
+channels:
+  - conda-forge
+
+dependencies:
+  # Core
+  - python=3.10
+  - pip>=23
+
+  # Scientific / utility stack
+  - numpy
+  - scipy
+  - opencv
+  - pyyaml
+  - tqdm
+  - matplotlib
+  - ffmpeg
+  - ipykernel
+  - rich
+
+  # OpenMIM from PyPI
+  - pip:
+      - openmim
