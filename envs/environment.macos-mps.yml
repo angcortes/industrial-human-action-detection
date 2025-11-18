@@ -17,6 +17,7 @@ dependencies:
   - ffmpeg
   - ipykernel
   - rich
+  - chumpy
 
   # Things we install from PyPI
   - pip:
